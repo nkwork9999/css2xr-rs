@@ -1,0 +1,11 @@
+# Rust
+/target
+Cargo.lock
+
+# Wasm-pack
+/pkg
+
+# Node / Web
+node_modules/
+.DS_Store
+*.log
